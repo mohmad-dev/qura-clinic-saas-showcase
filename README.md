@@ -1,4 +1,4 @@
-# Qura — Multi-Tenant Cloud Clinic Management SaaS (Showcase)
+# AAFI — Multi-Tenant Cloud Clinic Management SaaS (Showcase)
 
 > **Note:** This repository is a public **engineering & architecture showcase**. Application source code is kept private to protect proprietary multi-tenant healthcare workflows.
 
@@ -7,7 +7,7 @@
 ---
 
 ## Overview
-Qura is an end-to-end multi-tenant healthcare SaaS designed to unify appointment scheduling, billing/POS, electronic medical records, prescriptions, inventory, insurance, and clinic-branded patient portals across three operating models:
+AAFI is an end-to-end multi-tenant healthcare SaaS designed to unify appointment scheduling, billing/POS, electronic medical records, prescriptions, inventory, insurance, and clinic-branded patient portals across three operating models:
 - Individual clinics
 - Multi-specialty clinics
 - Medical centers
@@ -33,13 +33,13 @@ flowchart LR
 ## Visual Previews
 
 ### Executive Dashboard
-![Qura Executive Dashboard](docs/images/marketing_dashboard_hero.png)
+![AAFI Executive Dashboard](docs/images/marketing_dashboard_hero.png)
 
 ### Doctor Examination Suite
-![Qura Doctor Suite](docs/images/marketing_doctor_suite.png)
+![AAFI Doctor Suite](docs/images/marketing_doctor_suite.png)
 
 ### Reception & Scheduling View
-![Qura Reception View](docs/images/marketing_reception_view.png)
+![AAFI Reception View](docs/images/marketing_reception_view.png)
 
 ## Tech Stack
 `Next.js 15` · `React 19` · `TypeScript` · `Tailwind CSS 4` · `Radix UI` · `shadcn/ui` · `TanStack Query` · `Zustand` · `Zod` · `PostgreSQL` · `Neon Serverless` · `Drizzle ORM` · `Upstash Redis` · `AES-256` · `Sentry` · `Docker` · `GitHub Actions` · `Vitest`
